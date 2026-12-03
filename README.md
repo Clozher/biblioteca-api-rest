@@ -1,7 +1,7 @@
 # Biblioteca API (ASP.NET Core y SQL Server)
 
 API REST para administrar el catálogo de una biblioteca: libros, revistas, libros de colección, enciclopedias y periódicos. Guarda los datos en SQL Server y permite consultarlos, crearlos, actualizarlos y eliminarlos.
- 
+
 
 
 ## Tecnologías
@@ -19,6 +19,8 @@ API REST para administrar el catálogo de una biblioteca: libros, revistas, libr
 | POST | `/materiales` | Crea un material | 201, 409 si el código ya existe |
 | PUT | `/materiales/{id}` | Actualiza un material | 204, 404, 409, 400 si se intenta cambiar el tipo |
 | DELETE | `/materiales/{id}` | Elimina un material | 204, 404 |
+
+Al ejecutar la API, la documentación interactiva está en /scalar. Conviene aclarar que usa Scalar versión 2.x porque el proyecto es .NET 9.
 
 ## Ejemplo: crear un libro
 
